@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Licenciamento & Contratos | Michele Souza Cezar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f1f5f9; }
+        .se-blue { color: #003A70; }
+        .bg-se-blue { background-color: #003A70; }
+        .bg-se-red { background-color: #E30613; }
+        .card { background: #ffffff; border-radius: 4px; border: 1px solid #e2e8f0; transition: box-shadow 0.3s; }
+        .nav-button { border-bottom: 3px solid transparent; color: #64748b; font-weight: 500; transition: all 0.2s; font-size: 0.7rem; text-transform: uppercase; white-space: nowrap; }
+        .nav-button.active { border-bottom: 3px solid #003A70; color: #003A70; font-weight: 700; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.3s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+        .perfil-badge { font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: 2px; text-transform: uppercase; }
+        .process-badge { background: #e2e8f0; color: #475569; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 800; }
+    </style>
+</head>
+<body class="text-slate-800 pb-12">
+
+    <header class="bg-se-blue text-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center border-b-4 border-se-red">
+            <div class="flex items-center gap-4">
+                <div class="bg-white p-1.5 rounded-sm">
+                    <svg width="25" height="25" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" fill="white"/><rect x="10" y="10" width="20" height="20" fill="#003A70"/></svg>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold uppercase tracking-tighter leading-none">Guia de Licenciamento & Contratos</h1>
+                    <p class="text-blue-300 text-[10px] font-medium mt-1 uppercase tracking-wider">Dicionário de Regras e Processos SoftExpert</p>
+                </div>
+            </div>
+            <div class="text-right">
+                <p class="text-[11px] font-bold text-white uppercase tracking-widest">Michele Souza Cezar</p>
+                <p class="text-[9px] text-blue-300 uppercase">Sales Operations | SoftExpert</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-8">
+
+        <nav class="flex border-b border-slate-300 mb-8 bg-white shadow-sm overflow-x-auto scrollbar-hide rounded-t-lg">
+            <button onclick="showTab('contratos')" id="btn-contratos" class="nav-button active px-6 py-4 flex items-center gap-2">
+                <i class="fas fa-file-signature text-se-red"></i> 1. Dicionário de Contratos
+            </button>
+            <button onclick="showTab('modalidades')" id="btn-modalidades" class="nav-button px-6 py-4 flex items-center gap-2">
+                <i class="fas fa-layer-group"></i> 2. Modalidades de Uso
+            </button>
+            <button onclick="showTab('perfis')" id="btn-perfis" class="nav-button px-6 py-4 flex items-center gap-2">
+                <i class="fas fa-user-shield"></i> 3. Perfis e Combinações
+            </button>
+            <button onclick="showTab('fluxo')" id="btn-fluxo" class="nav-button px-6 py-4 flex items-center gap-2">
+                <i class="fas fa-sync-alt"></i> 4. Ativação (DW/DC)
+            </button>
+        </nav>
+
+        <div id="contratos" class="tab-content active">
+            <div class="grid md:grid-cols-3 gap-4 mb-8">
+                <div class="card p-5 border-t-4 border-t-amber-500">
+                    <h4 class="font-bold se-blue text-xs uppercase mb-2">Temporário</h4>
+                    <p class="text-[11px] text-slate-600 mb-2">Projetos, auditorias e laboratórios.</p>
+                    <span class="text-[10px] font-bold text-amber-600">Prazo: 6 meses (Cli) / 1 ano (Parc)</span>
+                </div>
+                <div class="card p-5 border-t-4 border-t-blue-500">
+                    <h4 class="font-bold se-blue text-xs uppercase mb-2">Trial</h4>
+                    <p class="text-[11px] text-slate-600 mb-2">Degustação para Prospects ou novos módulos.</p>
+                    <span class="text-[10px] font-bold text-blue-600">Prazo Máximo: 2 meses</span>
+                </div>
+                <div class="card p-5 border-t-4 border-t-green-600">
+                    <h4 class="font-bold se-blue text-xs uppercase mb-2">Vigente</h4>
+                    <p class="text-[11px] text-slate-600 mb-2">Contrato padrão de venda para novos clientes.</p>
+                    <span class="text-[10px] font-bold text-green-600">Prazo: Conforme contratação</span>
+                </div>
+            </div>
+
+            <h3 class="text-xs font-bold uppercase text-slate-400 mb-4 tracking-widest">Processos de Entrada</h3>
+            <div class="space-y-4">
+                <div class="card p-4 flex gap-4 items-start">
+                    <span class="process-badge">SSO</span>
+                    <div>
+                        <h4 class="font-bold text-xs uppercase">Submeter Ordem de Venda (CML000007)</h4>
+                        <p class="text-[11px] text-slate-500 mt-1">Utilizado para novas vendas. Cadastro no formulário Customer. Requer atenção à versão contratada.</p>
+                    </div>
+                </div>
+                <div class="card p-4 flex gap-4 items-start">
+                    <span class="process-badge">LE008</span>
+                    <div>
+                        <h4 class="font-bold text-xs uppercase">Renovar Contrato de Cliente</h4>
+                        <p class="text-[11px] text-slate-500 mt-1">Renovações comerciais. Deve-se selecionar obrigatoriamente a licença a ser substituída.</p>
+                    </div>
+                </div>
+                <div class="card p-4 flex gap-4 items-start">
+                    <span class="process-badge">FI004</span>
+                    <div>
+                        <h4 class="font-bold text-xs uppercase">Solicitar Temporária / Trial</h4>
+                        <p class="text-[11px] text-slate-500 mt-1">Geração de licenças temporárias e alteração de registros de clientes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modalidades" class="tab-content">
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="card p-6">
+                    <h3 class="font-bold se-blue uppercase text-sm mb-3">Permanente vs Subscrição</h3>
+                    <div class="space-y-4 text-[11px]">
+                        <div class="p-3 bg-slate-50 rounded">
+                            <p class="font-bold">Permanente:</p> Propriedade (CAPEX). Pagamento único + Manutenção anual.
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded">
+                            <p class="font-bold">Subscrição:</p> Direito de uso (OPEX). Modelo recorrente/SaaS.
+                        </div>
+                    </div>
+                </div>
+                <div class="card p-6">
+                    <h3 class="font-bold se-blue uppercase text-sm mb-3">Nominativa vs Flutuante</h3>
+                    <div class="space-y-4 text-[11px]">
+                        <div class="p-3 bg-slate-50 rounded">
+                            <p class="font-bold">Nominativa:</p> Login individual exclusivo 24/7.
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded">
+                            <p class="font-bold">Flutuante:</p> Compartilhada entre usuários (limite simultâneo).
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="perfis" class="tab-content">
+            <div class="card p-6 border-2 border-se-red mb-6">
+                <h3 class="text-sm font-black se-blue italic mb-4 uppercase">Regra do Sistema: Perfil FULL (70%)</h3>
+                <div class="grid md:grid-cols-2 gap-4 text-[11px] font-bold">
+                    <div class="flex items-center gap-2 text-se-red italic"><i class="fas fa-times-circle"></i> FULL + GESTOR / APOIO = ERRO</div>
+                    <div class="flex items-center gap-2 text-green-600"><i class="fas fa-check-circle"></i> FULL + BÁSICO / CONSULTA = OK</div>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="card p-4"><p class="text-[10px] font-bold se-blue">GESTOR (100%)</p><p class="text-[10px] text-slate-500">Gestão e Modelagem.</p></div>
+                <div class="card p-4"><p class="text-[10px] font-bold se-blue">APOIO (60%)</p><p class="text-[10px] text-slate-500">Execução operacional.</p></div>
+                <div class="card p-4"><p class="text-[10px] font-bold se-blue">BÁSICO (25%)</p><p class="text-[10px] text-slate-500">Instanciar e Autoavaliação.</p></div>
+                <div class="card p-4"><p class="text-[10px] font-bold text-slate-400">CONSULTA (10%)</p><p class="text-[10px] text-slate-500">Visualização apenas.</p></div>
+            </div>
+        </div>
+
+        <div id="fluxo" class="tab-content">
+            <div class="card p-8 bg-slate-900 text-white">
+                <h3 class="text-sm font-bold uppercase mb-6 flex items-center gap-2">
+                    <i class="fas fa-network-wired text-se-red"></i> Ciclo de Sincronização
+                </h3>
+                <div class="flex flex-col md:flex-row items-center gap-4 text-[11px] text-center">
+                    <div class="flex-1 p-4 border border-slate-700 rounded bg-slate-800">
+                        <p class="font-bold mb-1">SESUITE FORM</p>
+                        <p class="text-slate-400">Registro Inicial</p>
+                    </div>
+                    <i class="fas fa-chevron-right hidden md:block text-slate-600"></i>
+                    <div class="flex-1 p-4 border border-slate-700 rounded bg-slate-800">
+                        <p class="font-bold mb-1">DATA WAREHOUSE (DW)</p>
+                        <p class="text-slate-400 text-[10px]">Envio de hora em hora (Hora Cheia)</p>
+                    </div>
+                    <i class="fas fa-chevron-right hidden md:block text-slate-600"></i>
+                    <div class="flex-1 p-4 border border-slate-700 rounded bg-slate-800">
+                        <p class="font-bold mb-1">DISTRIBUTION CENTER (DC)</p>
+                        <p class="text-slate-400">Sincronização em Tempo Real</p>
+                    </div>
+                </div>
+                <p class="mt-8 text-[10px] text-amber-400 italic font-bold">
+                    Atenção! Se a licença aparece no portal Customer Details, ela já está no DC e pronta para funcionar.
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="max-w-5xl mx-auto px-6 py-8 text-center border-t border-slate-200 mt-8">
+        <p class="text-xs font-bold se-blue">Michele Souza Cezar | Sales Ops SoftExpert</p>
+    </footer>
+
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.nav-button').forEach(btn => btn.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            document.getElementById('btn-' + tabId).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
